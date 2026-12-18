@@ -92,7 +92,7 @@ jobs:
         uses: renovatebot/github-action@0f8f1d776438c9c3eac685549bef128e74fc332d # v48.0.2
         with:
           token: ${{ secrets.RENOVATE_TOKEN }}
-          renovate-image: ghcr.io/renovatebot/renovate:45.32.2@sha256:4947fcc4524d19633a8ba8f83429e9afa174b15b572b316b819900b645e41e69
+          renovate-image: ghcr.io/renovatebot/renovate:45.43.2@sha256:d07df53b6057cd53919e23d1c20938dd7d0fd35a2c557b9550ea73fafbe00346
         env:
           # ========== Self-hosted configurations ==========
           LOG_LEVEL: ${{ vars.RENOVATE_LOG_LEVEL || 'info' }}
